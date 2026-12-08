@@ -65,6 +65,10 @@ The client SDK is the QCore family. QCore.rs is the Rust core. QCore.js is publi
 4. Consensus specifications, the consensus-specs repository
 5. Security policy and how to report, the security documentation repository
 
+## Security
+
+The Quantova stack has been independently audited by [NioLabs](https://niolabs.io), and the Quantova cryptography and chain are covered by a live public bug bounty with [HackenProof](https://hackenproof.com/programs/quantova) where independent security researchers continue to test the code for rewards. The chain is at testnet.
+
 ## License
 
 Quantova Inc, 2026. See LICENSE.
